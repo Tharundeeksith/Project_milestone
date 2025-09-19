@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\data\\flamingodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\data\\flamingodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\models\\ticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\models\\ticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\models\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\models\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|c:\\users\\labuser\\source\\repos\\ticketgeneration\\ticketgeneration\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0D297412-1417-4348-8C0E-03EB74684D60}|TicketGeneration\\TicketGeneration.csproj|solutionrelative:ticketgeneration\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TicketDto.cs",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\TicketDto.cs",
+              "RelativeDocumentMoniker": "TicketGeneration\\Models\\TicketDto.cs",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\TicketDto.cs",
+              "RelativeToolTip": "TicketGeneration\\Models\\TicketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:01:20.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "TicketGeneration\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\Payment.cs",
+              "RelativeToolTip": "TicketGeneration\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:00:54.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "TicketGeneration\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\Customer.cs",
+              "RelativeToolTip": "TicketGeneration\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:03:27.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "TicketGeneration\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\Booking.cs",
+              "RelativeToolTip": "TicketGeneration\\Models\\Booking.cs",
+              "ViewState": "AgIAAAcAAABgyszMzMwHwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:52:07.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FlamingoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Data\\FlamingoDbContext.cs",
+              "RelativeDocumentMoniker": "TicketGeneration\\Data\\FlamingoDbContext.cs",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Data\\FlamingoDbContext.cs",
+              "RelativeToolTip": "TicketGeneration\\Data\\FlamingoDbContext.cs",
+              "ViewState": "AgIAAAoAAACwZmZmZuYjwBQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:59:48.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "TicketGeneration\\Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "TicketGeneration\\Controllers\\TicketController.cs",
+              "ViewState": "AgIAAD0AAAAAMzMzMzMZwCQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:01:53.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Program.cs",
+              "RelativeDocumentMoniker": "TicketGeneration\\Program.cs",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Program.cs",
+              "RelativeToolTip": "TicketGeneration\\Program.cs",
+              "ViewState": "AgIAABwAAAAAzczMzMwHwB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:59:05.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\Flight.cs",
+              "RelativeDocumentMoniker": "TicketGeneration\\Models\\Flight.cs",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\Models\\Flight.cs",
+              "RelativeToolTip": "TicketGeneration\\Models\\Flight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T06:51:30.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\appsettings.json",
+              "RelativeDocumentMoniker": "TicketGeneration\\appsettings.json",
+              "ToolTip": "C:\\Users\\labuser\\source\\repos\\TicketGeneration\\TicketGeneration\\appsettings.json",
+              "RelativeToolTip": "TicketGeneration\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T07:05:20.827Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
